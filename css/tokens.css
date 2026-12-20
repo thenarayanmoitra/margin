@@ -1,0 +1,58 @@
+:root {
+  /* ground and surfaces */
+  --ground: #F3EEE3;
+  --surface: #FBF8F1;
+  --white: #FFFFFF;
+  --ink: #1A1814;
+  --ink-soft: #1F1B16;
+  --muted: #6B6457;
+  --rule: #E2DACB;
+  --rule-soft: #EEE7DA;
+  --chip-border: #D4CAB7;
+
+  /* accents */
+  --ember: #C2461C;
+  --ember-text: #B23F17;
+  --ember-light: #E07A47;
+  --gold: #E9B872;
+  --forest: #2F4A38;
+  --pencil-blue: #3B5A8C;
+
+  /* highlights */
+  --hl-yellow: #F5D66C;
+  --hl-mint: #A9DDB9;
+  --hl-rose: #F2B4AE;
+  --hl-sky: #A9CBEF;
+
+  /* heat map */
+  --heat-0: #EAE3D5;
+  --heat-1: #F4CDB6;
+  --heat-2: #E59C76;
+  --heat-3: #C2461C;
+  --heat-4: #8F2F10;
+
+  /* type */
+  --font-book: "Literata", Georgia, serif;
+  --font-ui: "Inter Tight", system-ui, sans-serif;
+  --font-news: "Newsreader", Georgia, serif;
+  --font-atkinson: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-hand: "Caveat", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* shape */
+  --r-sm: 12px;
+  --r-btn: 16px;
+  --r-card: 20px;
+  --r-hero: 26px;
+  --r-sheet: 30px;
+  --tap: 44px;
+}
+
+/* reading themes, set data-theme on the reader root */
+[data-theme="paper"] { --page: #FBF8F1; --text: #1F1B16; --text-muted: #6B6457; --page-rule: #E6DECF; --accent: #C2461C; }
+[data-theme="sepia"] { --page: #F2E5CC; --text: #3A2D1D; --text-muted: #6A583F; --page-rule: #DFCCA9; --accent: #B23F17; }
+[data-theme="night"] { --page: #141310; --text: #D9D1C1; --text-muted: #958C7E; --page-rule: #2C2923; --accent: #E07A47; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
