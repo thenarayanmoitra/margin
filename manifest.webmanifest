@@ -1,0 +1,19 @@
+{
+  "name": "Margin",
+  "short_name": "Margin",
+  "description": "A calm reading app for your own books and documents.",
+  "id": "/",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3EEE3",
+  "theme_color": "#F3EEE3",
+  "lang": "en",
+  "categories": ["books", "education"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
